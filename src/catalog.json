@@ -1,0 +1,153 @@
+{
+  "automations": [
+    {
+      "title": "Lead follow-up system",
+      "tag": "After two days without a reply",
+      "desc": "Send a follow-up through your approved channel when a lead has gone quiet for two days. Cancel the follow-up if they reply or the lead is closed."
+    },
+    {
+      "title": "Document generation",
+      "tag": "When a document is requested",
+      "desc": "Fill proposals, quotes and contracts from your templates and approved customer or deal records. Prepare each document for review and sending."
+    },
+    {
+      "title": "AI call analysis",
+      "tag": "After a sales call",
+      "desc": "Summarize the client’s needs, objections and agreed next step from an authorized call transcript, then attach the summary to the deal."
+    },
+    {
+      "title": "Post-call task creation",
+      "tag": "When a call ends",
+      "desc": "Turn agreed action items into tasks with an owner and due date. Flag unclear assignments or deadlines for the team to review."
+    },
+    {
+      "title": "Missed-call text-back",
+      "tag": "When a call is missed",
+      "desc": "Send a prompt text from your business number with a callback or booking option so the caller knows how to reach you."
+    },
+    {
+      "title": "AI voice receptionist",
+      "tag": "When someone calls",
+      "desc": "Answer common questions, check calendar availability and book appointments. Route calls that need personal attention to your team."
+    },
+    {
+      "title": "No-task lead tracking",
+      "tag": "Every morning",
+      "desc": "Send a list of open leads with no scheduled next step to the sales team, grouped by owner so each person can plan their follow-up."
+    },
+    {
+      "title": "Upsell creation",
+      "tag": "Weekly",
+      "desc": "Flag customers who match your rules and draft a relevant offer for the account owner to review."
+    },
+    {
+      "title": "Client onboarding",
+      "tag": "After a client signs",
+      "desc": "Send the welcome email, intake form and kickoff scheduling link when a signed agreement is recorded."
+    },
+    {
+      "title": "Invoice and payment reminders",
+      "tag": "After one week unpaid",
+      "desc": "Send a polite reminder with the invoice reference and a payment link. Stop reminders once payment is recorded."
+    }
+  ],
+  "modules": [
+    {
+      "title": "Workflow & Approvals",
+      "tag": "Zero Chasing",
+      "desc": "Purchase requests, leave sign-offs & expense approvals routed via 1-tap WhatsApp buttons."
+    },
+    {
+      "title": "Document & Data Entry",
+      "tag": "Auto-OCR",
+      "desc": "Extract data from vendor invoices, bills and customs forms for review and database entry."
+    },
+    {
+      "title": "Omnichannel Support",
+      "tag": "WhatsApp & SMS",
+      "desc": "Instant 24/7 replies, tracking reminders, dispatch SMS & interactive booking updates."
+    },
+    {
+      "title": "Sales & Lead Management",
+      "tag": "15s Follow-Up",
+      "desc": "Capture leads from web, WhatsApp and ads, score intent and sync with your CRM."
+    },
+    {
+      "title": "Executive BI Dashboards",
+      "tag": "Hands-Free BI",
+      "desc": "Daily 9:00 AM WhatsApp snapshots & automated weekly PDF analytics reports."
+    },
+    {
+      "title": "Logistics Operations",
+      "tag": "Dispatch to POD",
+      "desc": "Automates driver assignments, GPS milestones, geofence alerts & digital PODs."
+    },
+    {
+      "title": "Hospitality & Restaurant",
+      "tag": "Table & Room Sync",
+      "desc": "Syncs bookings, online orders, table turnovers, kitchen buffers & shift rosters."
+    },
+    {
+      "title": "Finance & HR Workflows",
+      "tag": "Payroll & Billing",
+      "desc": "Recurring billing, polite overdue reminders, biometric attendance & payroll."
+    },
+    {
+      "title": "Deep System Integrations",
+      "tag": "Unified Stack",
+      "desc": "Bridges Tally, Zoho, SAP, Salesforce, Google Sheets & Razorpay into one API mesh."
+    }
+  ],
+  "engineering": [
+    {
+      "title": "Custom Software",
+      "tag": "Bespoke",
+      "desc": "Enterprise backends, microservices, inventory engines & automated billing."
+    },
+    {
+      "title": "Web Engineering",
+      "tag": "React / Next",
+      "desc": "High-performance SaaS portals, dashboards & headless e-commerce."
+    },
+    {
+      "title": "Mobile Apps",
+      "tag": "iOS & Android",
+      "desc": "Native & Flutter/React Native apps engineered for smooth offline sync."
+    },
+    {
+      "title": "AI & Machine Learning",
+      "tag": "Agentic & ML",
+      "desc": "Autonomous LLM agents, OCR vision, fine-tuning & predictive analytics."
+    },
+    {
+      "title": "Cybersecurity",
+      "tag": "Security engineering",
+      "desc": "Security assessments, endpoint hardening and support for security controls."
+    },
+    {
+      "title": "Cloud & DevOps",
+      "tag": "GCP / AWS",
+      "desc": "Multi-cloud architecture, Docker/K8s orchestration & automated CI/CD."
+    },
+    {
+      "title": "Blockchain",
+      "tag": "Web3",
+      "desc": "Smart contracts, immutable ledger auditing & verification systems."
+    },
+    {
+      "title": "UI/UX Systems",
+      "tag": "Figma",
+      "desc": "Human-centered journeys, interactive prototypes & accessible design systems."
+    },
+    {
+      "title": "ERP & API Mesh",
+      "tag": "Tally / SAP",
+      "desc": "Two-way sync across Tally, Zoho, SAP, Salesforce & Razorpay."
+    },
+    {
+      "title": "QA & ongoing support",
+      "tag": "Reliability",
+      "desc": "Regression testing, performance checks and support terms defined in your scope."
+    }
+  ]
+}

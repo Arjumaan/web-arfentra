@@ -1,0 +1,14 @@
+{
+  "name": "arfentra-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "preview": "node preview.mjs",
+    "dev": "npm run build && npm run preview"
+  },
+  "dependencies": { "react": "19.1.1", "react-dom": "19.1.1", "clsx": "2.1.1", "tailwind-merge": "3.3.1", "@paper-design/shaders": "0.0.84", "lucide-react": "1.88.0" },
+  "devDependencies": { "esbuild": "0.25.9", "typescript": "5.9.3", "@types/react": "19.1.16", "tailwindcss": "4.1.14", "@tailwindcss/postcss": "4.1.14", "postcss": "8.5.6" }
+}
