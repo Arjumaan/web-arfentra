@@ -5,10 +5,29 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.worker.json --noEmit",
+    "test": "node --test test/worker.test.mjs",
+    "cf-typegen": "wrangler types",
+    "dev:worker": "wrangler dev",
+    "deploy": "wrangler deploy",
     "preview": "node preview.mjs",
     "dev": "npm run build && npm run preview"
   },
-  "dependencies": { "react": "19.1.1", "react-dom": "19.1.1", "clsx": "2.1.1", "tailwind-merge": "3.3.1", "@paper-design/shaders": "0.0.84", "lucide-react": "1.88.0" },
-  "devDependencies": { "esbuild": "0.25.9", "typescript": "5.9.3", "@types/react": "19.1.16", "tailwindcss": "4.1.14", "@tailwindcss/postcss": "4.1.14", "postcss": "8.5.6" }
+  "dependencies": {
+    "@paper-design/shaders": "0.0.84",
+    "clsx": "2.1.1",
+    "lucide-react": "1.88.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "tailwind-merge": "3.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.14",
+    "@types/react": "19.1.16",
+    "esbuild": "0.25.9",
+    "postcss": "8.5.6",
+    "tailwindcss": "4.1.14",
+    "typescript": "5.9.3",
+    "wrangler": "^4.171.1"
+  }
 }

@@ -24,6 +24,7 @@ await build({
   }
 });
 await cp('public/media', 'dist/media', { recursive:true });
+await cp('public/_headers', 'dist/_headers');
 await cp('notices', 'dist/licenses', { recursive:true });
 for (const [route, name, description] of pages) {
   const base = route ? '../'.repeat(route.split('/').length) : './';

@@ -1,0 +1,41 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "arfentra-website",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-08",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "arfentra.com", "custom_domain": true },
+    { "pattern": "www.arfentra.com", "custom_domain": true }
+  ],
+  "vars": {
+    "CANONICAL_HOST": "arfentra.com",
+    "ACCESS_TEAM_DOMAIN": "arfentra.cloudflareaccess.com",
+    "ACCESS_POLICY_AUD": "9f56c9bdf014c6b42472d8a0366759521b08f96efffffda6aa3f4306ec8205da,22e4f6581975a7bc5674cad37d95c1084d1aa0f4a228cb3e59022526493dbbc4",
+    "ACCESS_PROTECTED_PREFIXES": "/admin,/dashboard,/app",
+    "ACCESS_PROTECTED_HOSTS": "admin.arfentra.com,app.arfentra.com,dashboard.arfentra.com",
+    "EXTRA_CONNECT_SRC": ""
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  }
+}
